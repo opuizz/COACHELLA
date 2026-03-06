@@ -1,0 +1,329 @@
+/* layout */
+#header {
+}
+#main {
+}
+#footer {
+}
+.container {
+  width: 1160px;
+  margin: 0 auto;
+}
+
+/* ********header******* */
+#header nav {
+  height: 67px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-family: "Inter", sans-serif;
+}
+.logo {
+  font-family: "IM Fell English", serif;
+  font-size: 32px;
+}
+.logo span {
+  font-size: 24px;
+}
+.gnb {
+}
+.gnb ul {
+  display: flex;
+}
+.gnb ul li {
+}
+.gnb ul li a {
+  font-size: 20px;
+  font-weight: bold;
+  padding: 0 10px;
+}
+.gnb ul li a:hover {
+  color: rgb(252, 174, 85);
+}
+.lnb {
+}
+.lnb ul {
+  display: flex;
+}
+.lnb ul li {
+}
+.lnb ul li a {
+  font-size: 18px;
+  padding: 0 8px;
+}
+.lnb ul li a:hover {
+}
+/* **********main********* */
+.slider h1 {
+  font-family: "IM Fell English", serif;
+  position: absolute;
+  top: 0px;
+  left: 700px;
+  color: blue;
+}
+/* //slider */
+.main_page {
+  margin: 0 auto;
+}
+.main_txt {
+  width: 1160px;
+  text-align: center;
+  padding: 60px 0;
+}
+.main_txt h2 {
+  font-family: "IM Fell English", serif;
+  padding-bottom: 10px;
+}
+.main_text span {
+  font-size: 24px;
+}
+.page {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+}
+.page01 {
+  width: 570px;
+  height: 370px;
+  position: relative;
+  padding-right: 34px;
+}
+.page01 h3 {
+  position: absolute;
+  top: 224px;
+  left: 15px;
+}
+.page01 .info_txt {
+  position: absolute;
+  top: 246px;
+  left: 15px;
+}
+.page01 .more {
+  position: absolute;
+  top: 300px;
+  left: 15px;
+  background-color: #3be8bf;
+  padding: 5px 10px;
+}
+.page02 {
+  width: 570px;
+  height: 370px;
+  position: relative;
+  padding-left: 34px;
+}
+.page02 h3 {
+  position: absolute;
+  top: 224px;
+  left: 49px;
+}
+.page02 .info_txt2 {
+  position: absolute;
+  top: 246px;
+  left: 49px;
+}
+.page02 .more2 {
+  position: absolute;
+  top: 300px;
+  left: 49px;
+  background-color: #e8633b;
+  padding: 5px 10px;
+}
+/* //main_page */
+/* community */
+.community {
+  background-color: #ffaab9;
+}
+.community > .container {
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 60px 0;
+  height: 417px;
+}
+.text {
+  display: block;
+  display: flex;
+  flex-direction: column;
+  padding-top: 60px;
+  text-align: center;
+}
+.text h2 {
+  font-family: "IM Fell English", serif;
+  font-size: 48px;
+  font-weight: 400;
+}
+.strong {
+  display: flex;
+  flex-direction: column;
+  font-style: normal;
+}
+.community_bar {
+}
+.img01 {
+  width: 376px;
+  height: 354px;
+  background-color: blueviolet;
+}
+.img02 {
+  width: 376px;
+  height: 354px;
+  background-color: rgb(83, 55, 110);
+}
+/* ／／community*/
+/* line up */
+.line_up {
+  padding: 60px 0;
+  height: 744px;
+}
+.line_up h2 {
+  font-family: "IM Fell English", serif;
+  font-size: 48px;
+  font-weight: 400;
+  padding-bottom: 10px 0;
+}
+.line_up_img {
+  padding-bottom: 30px;
+}
+.contents {
+  display: flex;
+  justify-content: space-between;
+}
+.content_box {
+  width: 373px;
+  height: 331px;
+}
+.line_up_txt span {
+  display: block;
+  padding-top: 10px;
+  padding-left: 20px;
+}
+.line_up_txt span:nth-child(1) {
+  font-size: 30px;
+}
+.line_up_txt span:nth-child(2) {
+  font-size: 16px;
+}
+.more_line_up {
+  display: flex;
+  padding-top: 20px;
+  padding-left: 20px;
+}
+.more_line_up:nth-child(1) {
+  font-size: 18px;
+  font-weight: 400;
+}
+.content_box02 {
+  width: 373px;
+  height: 331px;
+}
+.content_box03 {
+  width: 373px;
+  height: 331px;
+}
+.line_up_box {
+  width: 372.98px;
+  height: 191px;
+  background-color: #d9d9d9;
+}
+/* //line up */
+/* ********banner********* */
+.banner {
+  margin: 0 auto;
+  position: relative;
+  color: #fff;
+}
+.banner h4 {
+  position: absolute;
+  top: 150px;
+  width: 1980px;
+  text-align: center;
+}
+.banner h6 {
+  position: absolute;
+  top: 180px;
+  width: 1980px;
+  text-align: center;
+}
+/* //banner */
+/* **********info*********** */
+.info_box {
+  height: 627px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-content: space-between;
+  padding: 30px 0;
+}
+.info_box01 {
+  width: 364px;
+  height: 268px;
+  background-color: #d9d9d9;
+  padding-top: 20px 0 0 20px;
+}
+.info_box h4 {
+  font-size: 24px;
+  padding-top: 20px;
+  padding-left: 20px;
+}
+.info_txt {
+  display: block;
+  display: flex;
+  flex-direction: column;
+  font-size: 20px;
+  padding-top: 20px;
+  padding-left: 20px;
+}
+.info_box02 {
+  width: 364px;
+  height: 268px;
+  background-color: #d9d9d9;
+}
+.info_box03 {
+  width: 364px;
+  height: 268px;
+  background-color: #d9d9d9;
+}
+.info_box04 {
+  width: 364px;
+  height: 268px;
+  background-color: #d9d9d9;
+}
+.info_box05 {
+  width: 364px;
+  height: 268px;
+  background-color: #d9d9d9;
+}
+.info_box06 {
+  width: 364px;
+  height: 268px;
+  background-color: #d9d9d9;
+}
+.info_box01 .view {
+  padding-top: 60px;
+}
+.info_box02 .view {
+  padding-top: 90px;
+}
+.info_box03 .view {
+  padding-top: 60px;
+}
+.info_box04 .view {
+  padding-top: 3px;
+}
+.info_box05 .view {
+  padding-top: 30px;
+}
+.info_box06 .view {
+  padding-top: 60px;
+}
+/* //info */
+/* *********footer******** */
+.footer_inner {
+  display: flex;
+  justify-content: space-between;
+}
+.footer_right ul {
+  display: flex;
+}
